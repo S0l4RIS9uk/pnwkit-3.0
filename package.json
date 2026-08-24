@@ -40,7 +40,7 @@
   },
   "scripts": {
     "build": "tsup",
-    "postinstall": "npm run build",
+    "prepare": "npm run build",
     "typecheck": "tsc --noEmit",
     "docs": "typedoc",
     "lint": "eslint src",
